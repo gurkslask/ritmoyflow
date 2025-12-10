@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tagbbbbs on Ritmo &amp; Flow</title>
+    <link>http://localhost:1313/tagbbbbs/</link>
+    <description>Recent content in Tagbbbbs on Ritmo &amp; Flow</description>
+    <generator>Hugo</generator>
+    <language>sv-se</language>
+    <atom:link href="http://localhost:1313/tagbbbbs/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

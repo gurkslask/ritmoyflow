@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title></title>
+    <link>//localhost:1313/</link>
+    <description>Recent content on </description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 10 Dec 2025 10:56:27 +0100</lastBuildDate>
+    <atom:link href="//localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Index</title>
+      <link>//localhost:1313/friends/</link>
+      <pubDate>Wed, 10 Dec 2025 10:56:27 +0100</pubDate>
+      <guid>//localhost:1313/friends/</guid>
+      <description>&lt;hr&gt;&#xA;&lt;h2 id=&#34;base-info&#34;&gt;Base info&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;nickname: Lruihao&lt;/li&gt;&#xA;&lt;li&gt;avatar: &lt;a href=&#34;https://lruihao.cn/images/avatar.jpg&#34;&gt;https://lruihao.cn/images/avatar.jpg&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;url: &lt;a href=&#34;https://lruihao.cn&#34;&gt;https://lruihao.cn&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;description: Lruihao&amp;rsquo;s Note&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;friendly-reminder&#34;&gt;Friendly Reminder&lt;/h2&gt;&#xA;&lt;p&gt;Comment like this:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-markdown&#34; data-lang=&#34;markdown&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;```yaml&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&lt;/span&gt;- &lt;span style=&#34;color:#f92672&#34;&gt;nickname&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;&amp;lt;your nickname&amp;gt;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;avatar&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;&amp;lt;your avatar&amp;gt;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;url&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;&amp;lt;your site link&amp;gt;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#f92672&#34;&gt;description&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;&amp;lt;description of your site&amp;gt;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;```&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol&gt;&#xA;&lt;li&gt;If you want to exchange link, please leave a comment as the above format. (personal non-commercial blogs / websites only)&lt;/li&gt;&#xA;&lt;li&gt;:(fa-solid fa-exclamation-triangle): Website failure, stop maintenance and improper content may be unlinked!&lt;/li&gt;&#xA;&lt;li&gt;Those websites that do not respect other people&amp;rsquo;s labor achievements, reprint without source, or malicious acts, please do not come to exchange.&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>Contact</title>
+      <link>//localhost:1313/posts/431e63a/</link>
+      <pubDate>Tue, 09 Dec 2025 10:53:43 +0100</pubDate>
+      <guid>//localhost:1313/posts/431e63a/</guid>
+      <description>&lt;h1 id=&#34;kontaktuppgifter&#34;&gt;Kontaktuppgifter&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;email: &lt;a href=&#34;mailto:ritmoyflow@gmail.com&#34;&gt;ritmoyflow@gmail.com&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>My First Post</title>
+      <link>//localhost:1313/posts/583bc6c/</link>
+      <pubDate>Tue, 09 Dec 2025 10:18:46 +0100</pubDate>
+      <guid>//localhost:1313/posts/583bc6c/</guid>
+      <description>&lt;h1 id=&#34;my-first-post&#34;&gt;My first post&lt;/h1&gt;</description>
+    </item>
+  </channel>
+</rss>

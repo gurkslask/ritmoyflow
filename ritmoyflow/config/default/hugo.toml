@@ -1,0 +1,64 @@
+baseURL = 'https://ritmoyflow.se'
+languageCode = 'sv-se'
+title = 'Ritmo & Flow'
+[module]
+  [[module.imports]]
+    path = "github.com/hugo-fixit/FixIt"
+
+
+[menu]
+  [[menu.main]]
+    identifier = ""
+    # FixIt 0.2.14 | NEW Identifier of the parent menu item
+    parent = ""
+    # you can add extra information before the name (HTML format is supported), such as icons
+    pre = ""
+    # you can add extra information after the name (HTML format is supported), such as icons
+    post = ""
+    name = "Kontakt"
+    url = "/categories/contact"
+    # title will be shown when you hover on this menu link
+    title = "Kontakt"
+    weight = 1
+    # FixIt 0.2.14 | NEW add user-defined content to menu items
+    [menu.main.params]
+      # add css class to a specific menu item
+      class = ""
+      # whether set as a draft menu item whose function is similar to a draft post/page
+      draft = false
+      # FixIt 0.2.16 | NEW add fontawesome icon to a specific menu item
+      icon = ""
+      # FixIt 0.2.16 | NEW set menu item type, optional values: ["mobile", "desktop"]
+      type = ""
+      # FixIt 0.3.9 | NEW whether to show the submenu item divider line
+      divided = false
+  [[menu.main]]
+    identifier = ""
+    # FixIt 0.2.14 | NEW Identifier of the parent menu item
+    parent = ""
+    # you can add extra information before the name (HTML format is supported), such as icons
+    pre = ""
+    # you can add extra information after the name (HTML format is supported), such as icons
+    post = ""
+    name = "Dans"
+    url = "/categories/dans/"
+    # title will be shown when you hover on this menu link
+    title = "Dans"
+    weight = 1
+    # FixIt 0.2.14 | NEW add user-defined content to menu items
+    [menu.main.params]
+      # add css class to a specific menu item
+      class = ""
+      # whether set as a draft menu item whose function is similar to a draft post/page
+      draft = false
+      # FixIt 0.2.16 | NEW add fontawesome icon to a specific menu item
+      icon = ""
+      # FixIt 0.2.16 | NEW set menu item type, optional values: ["mobile", "desktop"]
+      type = ""
+      # FixIt 0.3.9 | NEW whether to show the submenu item divider line
+      divided = false
+[params]
+  version = "0.3.0"
+  description = "This is my website for the organisation ritmo and flow"
+  keywords = ["bachata", "dans", "west coast swint", "wcs", "kalmar", "sweden"]
+
