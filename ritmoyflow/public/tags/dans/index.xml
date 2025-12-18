@@ -1,19 +1,23 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Dans on </title>
-    <link>//localhost:1313/tags/dans/</link>
-    <description>Recent content in Dans on </description>
-    <generator>Hugo</generator>
+    <title>Dans on Ritmo n flow</title>
+    <link>http://localhost:1313/tags/dans/</link>
+    <description>Recent content in Dans on Ritmo n flow</description>
+    <image>
+      <title>Ritmo n flow</title>
+      <url>http://localhost:1313/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>http://localhost:1313/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+    </image>
+    <generator>Hugo -- 0.147.3</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 09 Dec 2025 10:18:46 +0100</lastBuildDate>
-    <atom:link href="//localhost:1313/tags/dans/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/dans/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>My First Post</title>
-      <link>//localhost:1313/posts/583bc6c/</link>
-      <pubDate>Tue, 09 Dec 2025 10:18:46 +0100</pubDate>
-      <guid>//localhost:1313/posts/583bc6c/</guid>
-      <description>&lt;h1 id=&#34;my-first-post&#34;&gt;My first post&lt;/h1&gt;</description>
+      <title>Danser</title>
+      <link>http://localhost:1313/dans/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/dans/</guid>
+      <description>Dessa danser håller vi på med</description>
     </item>
   </channel>
 </rss>
