@@ -5,7 +5,7 @@ title = ''
 url = '/'
 +++
 
-# Ritmo & flow
+# Ritmo n flow
 
 Vi är en dansförening som vill främja dans i kalmarområdet med kurser och events.
 Vi har för närvarande kurser i: 
