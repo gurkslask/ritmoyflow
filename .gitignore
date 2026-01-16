@@ -1,1 +1,4 @@
-ritmoyflow/public/*
+/ritmoyflow/public/
+/ritmoyflow/resources/_gen/
+static/
+public/

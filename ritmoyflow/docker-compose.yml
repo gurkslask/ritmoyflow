@@ -1,0 +1,17 @@
+# version: '3.3'  
+
+services:
+  munin:
+    image: hugomods/hugo
+    volumes:
+      - ".:/src"
+    ports:
+      - "1314:1313"
+    command: server -D --baseURL ritmoyflow.se --appendPort=true --config hugo.yml -e development
+    #networks:
+      #- valhalla
+
+#networks:
+  #valhalla:
+    #driver: bridge
+
